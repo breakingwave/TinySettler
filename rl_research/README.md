@@ -25,6 +25,8 @@ uv pip install --python .venv-mac-collection/bin/python -r rl_research/mac-colle
 
 The planning harness scores immediate action effects with `evaluate_action` and uses PPO rollouts for first-move and build-plan comparisons with `evaluate_position`. To reproduce the student panels, supply the locally retained `selfplay-final.pt` from the checkpoint-1900 run, the corresponding Qwen adapters, and the original panel fixtures. The [self-play training receipt](results/selfplay-mac-60pct-20261119T1435Z/training-complete.json) records the artifact digest.
 
+The [Mac collection driver](mac_bc_collection.py) can resume the historical 10,000-game BC collection using its original frozen benchmark source and board manifest. Its input directories are under local `rl_research/results/`.
+
 ## Four-player agents
 
 | Code | Purpose |

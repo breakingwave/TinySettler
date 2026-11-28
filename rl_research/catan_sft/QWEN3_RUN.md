@@ -14,7 +14,7 @@ The launcher prints its run ID. Retrieve the result with `modal volume get tinys
 
 ### Alternative Colab pilot
 
-Open `qwen3_colab.ipynb` in Colab, select an A100, and grant the notebook access to the Colab secret `WANDB_API_KEY`. Run the cells and select `rl_research/results/qwen3-sft-prep/qwen3-colab-input.zip` at the upload prompt. The pilot uses 256 training replies and 32 validation replies, including the longest in each split. Download `qwen3-colab-pilot.json`, then disconnect and delete the runtime.
+Open the [Qwen3 pilot notebook](qwen3_colab.ipynb) in Colab, select an A100, and grant the notebook access to the Colab secret `WANDB_API_KEY`. Run the cells and select `rl_research/results/qwen3-sft-prep/qwen3-colab-input.zip` at the upload prompt. The pilot uses 256 training replies and 32 validation replies, including the longest in each split. Download `qwen3-colab-pilot.json`, then disconnect and delete the runtime.
 
 The report includes validation loss, non-padding training tokens per second, peak allocated GPU memory, and the W&B run URL. Dividing 32,257,762 by the measured tokens per second gives a training-only estimate in seconds on the pilot hardware. Modal validation, checkpointing and startup add time.
 
