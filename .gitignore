@@ -1,20 +1,52 @@
 node_modules/
 dist/
+/sites/settler-duel/dist/game/
 
+# Python environments and caches
 .venv/
+.venv-*/
+venv/
 __pycache__/
 *.pyc
-
-# Local caches and machine files
 .DS_Store
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .cache/
 .chart-data-*/
-.venv-*/
 
-# Credentials and local agent configuration
+# Generated experiment outputs. Selected reports are already tracked.
+catan-results/
+rl_research/results/
+test-results/
+output/
+outputs/
+tmp/
+checkpoints/
+weights/
+datasets/
+data/
+artifacts/
+evidence/
+wandb/
+*.jsonl
+*.log
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.f32
+*.npz
+*.npy
+*.bin
+*.wasm
+*.sqlite*
+*.zip
+*.tar
+*.gz
+
+# Credentials and local tooling
 .env
 .env.*
 !.env.example
@@ -24,6 +56,8 @@ __pycache__/
 .config/
 .codex/
 .agents/
+.openai/
+.sites-checkout/
 .netrc
 .npmrc
 .pypirc
@@ -39,7 +73,3 @@ secrets.*
 *.key
 id_ed25519*
 id_rsa*
-
-# Rebuildable presentation intermediates and an obsolete source archive
-output/llm-proposal/build/
-/rl_research.zip

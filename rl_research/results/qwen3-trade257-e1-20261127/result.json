@@ -1,0 +1,26 @@
+{
+  "adapter_sha256": "6beeeda578072f4229326b8aa3b70659695629477c38f32f19036e36504a9378",
+  "dataset_sha256": {
+    "test": "503eeda62469dfde494bcb930db28074c47c2435d046eff630920d50f836d39d",
+    "train": "76c310a61e70cdcee1cfc7ca3828d6ce6aeb1e10f40d20076c4d565ccc9a5457"
+  },
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "held_out_history": [],
+  "longest_train_tokens": 5626,
+  "model": "Qwen/Qwen3-1.7B",
+  "parent_sha256": "57c91bfd197a96c0b603e5dd4a0c3127ab2d9a23a86c1feb18aceedeb24ee2d1",
+  "peak_allocated_gib": 13.68138313293457,
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "run_id": "qwen3-trade257-e1-20261127",
+  "run_url": "https://forge.coreweave.com/wandb/aarche-carnegie-mellon-university/tinysettler-llm/runs/qwen3-trade257-e1-20261127",
+  "stage": "modal-sft",
+  "steps": 5302,
+  "test_loss": 1.2547615766525269,
+  "test_rows": 8317,
+  "test_seconds": 937.7378,
+  "test_tokens": 22985440,
+  "tokens_this_session": 116614830,
+  "train_loss": 1.6678786118445854,
+  "train_tokens_per_second": 6615.415672988831,
+  "training_seconds": 17627.740381628002
+}

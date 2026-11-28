@@ -1,0 +1,123 @@
+{
+  "elapsed_seconds": 232.79461070895195,
+  "plan_sha256": "6931a093ebd7b2fb0268718d6d2356416f04ea04ffa355e69b8496e7321dcfed",
+  "results": {
+    "2": {
+      "attempts_per_policy": 10000,
+      "complete_boards": 5000,
+      "endpoint_failed": 0,
+      "estimates": {
+        "endpoint": {
+          "ci95": [
+            0.684,
+            0.7022025000000001
+          ],
+          "mean": 0.6933
+        },
+        "endpoint_adjusted": {
+          "ci95": [
+            0.6832563272680495,
+            0.7002429903781303
+          ],
+          "mean": 0.6917194566479918
+        },
+        "paired_gain": {
+          "ci95": [
+            0.0704,
+            0.0903
+          ],
+          "mean": 0.0803
+        },
+        "paired_gain_adjusted": {
+          "ci95": [
+            0.07087224131995373,
+            0.08991401829751788
+          ],
+          "mean": 0.08036373826233592
+        },
+        "parent": {
+          "ci95": [
+            0.6032,
+            0.6225025000000001
+          ],
+          "mean": 0.613
+        },
+        "parent_adjusted": {
+          "ci95": [
+            0.6022262253390246,
+            0.6203868829036522
+          ],
+          "mean": 0.6113557183856531
+        }
+      },
+      "locked_luck_coefficient": 0.014899853533130347,
+      "parent_failed": 0
+    },
+    "3": {
+      "attempts_per_policy": 10000,
+      "complete_boards": 5000,
+      "endpoint_failed": 0,
+      "estimates": {
+        "endpoint": {
+          "ci95": [
+            0.6653975,
+            0.6837
+          ],
+          "mean": 0.6747
+        },
+        "endpoint_adjusted": {
+          "ci95": [
+            0.6643071261347449,
+            0.6816115863226898
+          ],
+          "mean": 0.6729087893192034
+        },
+        "paired_gain": {
+          "ci95": [
+            0.0742,
+            0.0945
+          ],
+          "mean": 0.0845
+        },
+        "paired_gain_adjusted": {
+          "ci95": [
+            0.07379780452807369,
+            0.09315449460754502
+          ],
+          "mean": 0.08353089982340824
+        },
+        "parent": {
+          "ci95": [
+            0.5805,
+            0.5999
+          ],
+          "mean": 0.5902
+        },
+        "parent_adjusted": {
+          "ci95": [
+            0.5802856072435365,
+            0.5984844551427856
+          ],
+          "mean": 0.5893778894957943
+        }
+      },
+      "locked_luck_coefficient": 0.015871710275833256,
+      "parent_failed": 0
+    },
+    "head_to_head": {
+      "attempts": 10000,
+      "complete_boards": 5000,
+      "estimates": {
+        "endpoint": {
+          "ci95": [
+            0.6047,
+            0.6236
+          ],
+          "mean": 0.6142
+        }
+      },
+      "failed": 0
+    }
+  },
+  "total_games": 50000
+}

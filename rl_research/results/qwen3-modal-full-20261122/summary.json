@@ -1,0 +1,39 @@
+{
+  "app_id": "ap-0FsXPxPNz9RByy9Yqqeyei",
+  "wandb_url": "https://forge.coreweave.com/wandb/aarche-carnegie-mellon-university/tinysettler-llm/runs/dfd8f6ce683c53b8",
+  "optimizer_steps": 1236,
+  "epoch_average_train_loss": 1.6973866027535744,
+  "final_validation_loss": 1.309441328048706,
+  "eval_history": [
+    [
+      300,
+      1.4435279369354248
+    ],
+    [
+      600,
+      1.3666621446609497
+    ],
+    [
+      900,
+      1.32941734790802
+    ],
+    [
+      1200,
+      1.3099424839019775
+    ],
+    [
+      1236,
+      1.309441328048706
+    ]
+  ],
+  "trainer_seconds_including_periodic_evaluations": 5524.3849166,
+  "final_eval_seconds": 119.0523,
+  "app_wall_seconds": 5766.0,
+  "reported_cost_usd": "4.56555530",
+  "resource_costs_usd": {
+    "A100-80GB": "3.99861133",
+    "Memory": "0.40945780",
+    "CPU": "0.15198398",
+    "Network Egress": "0.00550219"
+  }
+}

@@ -1,0 +1,100 @@
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-left: auto;
+}
+
+#theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  white-space: nowrap;
+}
+#theme-toggle:hover { border-color: var(--muted); }
+.switch-track {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  width: 25px;
+  height: 15px;
+  padding: 2px;
+  background: #737b71;
+  border-radius: 12px;
+}
+.switch-track::after {
+  content: '';
+  width: 11px;
+  height: 11px;
+  background: #fffaf0;
+  border-radius: 50%;
+}
+[data-theme="dark"] .switch-track { background: #ab633e; }
+[data-theme="dark"] .switch-track::after { transform: translateX(10px); }
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #141a19;
+  --surface: #1e2624;
+  --ink: #f2eddf;
+  --muted: #b7c1b6;
+  --line: #3d4741;
+  --rust: #f2a079;
+  --teal: #9ed3c5;
+}
+[data-theme="dark"] .site-header { background: #171e1d; }
+[data-theme="dark"] :is(nav button, nav a:not(.nav-current), .online, .intro p, .board-title .icon,
+  .board-meta, .key-title, .legend-item, .subtle, .goal, .player-info, .score-num small,
+  .resource small, #dev-hand, .text-link, .events li, footer, footer span:first-child,
+  .empty-event, dialog p, dialog li) { color: var(--muted); }
+[data-theme="dark"] .text-link:hover { color: var(--rust); }
+[data-theme="dark"] .meta-divider { background: var(--line); }
+[data-theme="dark"] .online span { background: #9abe87; box-shadow: 0 0 0 3px #324338; }
+[data-theme="dark"] #board {
+  background: radial-gradient(ellipse at 50% 45%, #355654, #244241 70%, #1c3535);
+  border-color: #506760;
+}
+[data-theme="dark"] .map-svg image { filter: brightness(.86) saturate(.94); }
+[data-theme="dark"] .map-compass { color: #9ab7ad; }
+[data-theme="dark"] .map-compass text { fill: currentColor; }
+[data-theme="dark"] .map-svg { --shore-outer: #436a65; --shore-mid: #769185; --shore-inner: #b6b292; }
+[data-theme="dark"] :is(.player, .log-card .events li + li, dialog, .resource) { border-color: var(--line); }
+[data-theme="dark"] .avatar { background: #493329; border-color: #75513f; color: #efb18d; }
+[data-theme="dark"] .avatar.bot { background: #263d39; border-color: #49675f; color: #a5d9cd; }
+[data-theme="dark"] .move-card { background: #342c25; border-color: #5c4939; }
+[data-theme="dark"] :is(.turn-status, .move-hint) { color: #f2af8c; }
+[data-theme="dark"] .turn-status::before { background: #e89a76; }
+[data-theme="dark"] :is(.move-card p, .roll-readout) { color: #d3c6b4; }
+[data-theme="dark"] :is(.move-hint, .move-hint .list-toggle) { border-color: #65503e; }
+[data-theme="dark"] :is(.move-hint .list-toggle:hover, .soft-btn.active) { background: #4c392b; color: #ffd3b7; }
+[data-theme="dark"] :is(.outline, .soft-btn, .choice-list select, dialog select) {
+  background: #28312c; border-color: #576052; color: var(--ink);
+}
+[data-theme="dark"] :is(.outline:hover, .soft-btn:hover) { background: #374137; border-color: #87927e; }
+[data-theme="dark"] .soft-btn.active { border-color: var(--rust); }
+[data-theme="dark"] :is(.move-card, .dialog-inner) .action-btn {
+  color: #261d16; background: #e79b74; border-color: #e79b74;
+}
+[data-theme="dark"] :is(.move-card, .dialog-inner) .action-btn:hover { background: #f2b48d; }
+[data-theme="dark"] .resource { background: #29312a; }
+[data-theme="dark"] .resource > .icon { color: #e3dcc4; }
+[data-theme="dark"] .event-dot { background: #d99371; }
+[data-theme="dark"] .event-dot.bot { background: #82b9b0; }
+[data-theme="dark"] dialog::backdrop { background: #060b0bbc; }
+[data-theme="dark"] :is(button, a, select, summary):focus-visible { outline-color: #a4d1c4; }
+@media (max-width: 720px) {
+  .header-tools { margin-left: 0; }
+  #theme-toggle { min-height: 40px; }
+  .theme-label { display: none; }
+}
+@media (max-width: 400px) {
+  #theme-toggle { gap: 5px; padding-inline: 5px; }
+}

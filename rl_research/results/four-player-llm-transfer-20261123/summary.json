@@ -1,0 +1,49 @@
+{
+  "arms": {
+    "kimi": {
+      "completed": 20,
+      "decisions": 755,
+      "decisions_with_tool": 630,
+      "invalid_rounds": 0,
+      "mean_points": 6.7,
+      "median_decision_seconds": 6.686,
+      "pending": 0,
+      "scheduled": 20,
+      "terminal_win_rate": 0.25,
+      "truncated": 0,
+      "wins": 5,
+      "wins_per_scheduled": 0.25
+    },
+    "ppo": {
+      "completed": 20,
+      "decisions": 0,
+      "decisions_with_tool": 0,
+      "invalid_rounds": 0,
+      "mean_points": 7.05,
+      "median_decision_seconds": null,
+      "pending": 0,
+      "scheduled": 20,
+      "terminal_win_rate": 0.3,
+      "truncated": 0,
+      "wins": 6,
+      "wins_per_scheduled": 0.3
+    },
+    "qwen": {
+      "completed": 20,
+      "decisions": 510,
+      "decisions_with_tool": 492,
+      "invalid_rounds": 1,
+      "mean_points": 3,
+      "median_decision_seconds": 16.584000000000003,
+      "pending": 0,
+      "scheduled": 20,
+      "terminal_win_rate": 0.0,
+      "truncated": 0,
+      "wins": 0,
+      "wins_per_scheduled": 0.0
+    }
+  },
+  "kimi_only_wins": 5,
+  "matched_terminal_pairs": 20,
+  "qwen_only_wins": 0
+}

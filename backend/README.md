@@ -6,9 +6,6 @@ This process runs the board-game rules only. Browser workers run the language mo
 
 Python 3.11 or newer is required. The project environment currently uses Python 3.14.7.
 
-For the separate Python 3.12 Linux container environment, use the
-[Mac/Rex setup](../dev/README.md). Do not recreate the existing Mac `.venv`.
-
 ```sh
 uv venv --python python3 .venv
 uv pip install --python .venv/bin/python -r backend/requirements.txt

@@ -1,0 +1,27 @@
+{
+  "boards": 50,
+  "ci_high": 0.12,
+  "ci_low": -0.06,
+  "grpo": {
+    "completed_deals": 572,
+    "mean_points": 6.08,
+    "qwen_decisions": 4375,
+    "truncations": 0
+  },
+  "grpo_completed": 50,
+  "grpo_only": 3,
+  "grpo_win_rate": 0.06,
+  "grpo_wins": 3,
+  "paired_fixtures": 50,
+  "paired_gain": 0.02,
+  "sft": {
+    "completed_deals": 606,
+    "mean_points": 5.88,
+    "qwen_decisions": 4419,
+    "truncations": 0
+  },
+  "sft_completed": 50,
+  "sft_only": 2,
+  "sft_win_rate": 0.04,
+  "sft_wins": 2
+}

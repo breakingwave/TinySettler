@@ -1,0 +1,21 @@
+{
+  "master_seed": 202611162040,
+  "workers": 1,
+  "teacher_deadline": 30,
+  "max_actions": 20000,
+  "max_turns": 1000,
+  "empirical_wall_seconds": 7200,
+  "benchmark_games": 200,
+  "bc_games": 60,
+  "dagger_games_per_round": 20,
+  "benchmark_seconds": 2400,
+  "bc_seconds": 2400,
+  "dagger_seconds": 2400,
+  "fit_updates": 200,
+  "fit_batch_size": 64,
+  "fit_subset": 512,
+  "lr": 0.0003,
+  "cost_probe_games": 4,
+  "cost_probe_seconds": 180,
+  "fit_reserve_seconds": 60
+}

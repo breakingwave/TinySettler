@@ -1,0 +1,143 @@
+{
+  "best_added_minutes": 180,
+  "confirmation": {
+    "0": {
+      "games": 4000,
+      "seat_wins": [
+        291,
+        260,
+        199,
+        234
+      ],
+      "truncations": 0,
+      "win_rate": 0.246,
+      "wins": 984
+    },
+    "180": {
+      "games": 4000,
+      "seat_wins": [
+        345,
+        292,
+        268,
+        274
+      ],
+      "truncations": 0,
+      "win_rate": 0.29475,
+      "wins": 1179
+    }
+  },
+  "latest": "/Users/alexanderwang/projects/TinySettler/rl_research/results/four-player-grpo-opponent-arm1-20261127/plus-180min/turn-points-win/final.pt",
+  "paired_ci95": [
+    0.0325,
+    0.06475
+  ],
+  "paired_gain": 0.04875,
+  "reason": "two consecutive checks below improvement threshold",
+  "selected": "/Users/alexanderwang/projects/TinySettler/rl_research/results/four-player-grpo-opponent-arm1-20261127/plus-180min/turn-points-win/final.pt",
+  "training": {
+    "added_decisions": 89944847,
+    "added_games": 610560,
+    "cpu_pct": 69.41406172518374,
+    "seconds": 10802.842595166527
+  },
+  "validation": [
+    {
+      "additional_minutes": 0,
+      "games": 4000,
+      "missed_checks": 0,
+      "seat_wins": [
+        321,
+        250,
+        242,
+        222
+      ],
+      "truncations": 0,
+      "win_rate": 0.25875,
+      "wins": 1035
+    },
+    {
+      "additional_minutes": 30,
+      "games": 4000,
+      "missed_checks": 1,
+      "seat_wins": [
+        306,
+        263,
+        252,
+        243
+      ],
+      "truncations": 0,
+      "win_rate": 0.266,
+      "wins": 1064
+    },
+    {
+      "additional_minutes": 60,
+      "games": 4000,
+      "missed_checks": 0,
+      "seat_wins": [
+        318,
+        303,
+        254,
+        246
+      ],
+      "truncations": 0,
+      "win_rate": 0.28025,
+      "wins": 1121
+    },
+    {
+      "additional_minutes": 90,
+      "games": 4000,
+      "missed_checks": 1,
+      "seat_wins": [
+        335,
+        277,
+        274,
+        260
+      ],
+      "truncations": 0,
+      "win_rate": 0.2865,
+      "wins": 1146
+    },
+    {
+      "additional_minutes": 120,
+      "games": 4000,
+      "missed_checks": 0,
+      "seat_wins": [
+        334,
+        306,
+        272,
+        265
+      ],
+      "truncations": 0,
+      "win_rate": 0.29425,
+      "wins": 1177
+    },
+    {
+      "additional_minutes": 150,
+      "games": 4000,
+      "missed_checks": 1,
+      "seat_wins": [
+        345,
+        287,
+        261,
+        277
+      ],
+      "truncations": 0,
+      "win_rate": 0.2925,
+      "wins": 1170
+    },
+    {
+      "additional_minutes": 180,
+      "games": 4000,
+      "missed_checks": 2,
+      "seat_wins": [
+        342,
+        289,
+        278,
+        274
+      ],
+      "truncations": 0,
+      "win_rate": 0.29575,
+      "wins": 1183
+    }
+  ]
+}

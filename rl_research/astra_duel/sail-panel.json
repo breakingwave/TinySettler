@@ -1,0 +1,12 @@
+{
+  "models": {
+    "kimi": "moonshotai/Kimi-K3.1-Pro",
+    "glm": "zai-org/GLM-5.3"
+  },
+  "reasoning_efforts": ["low", "high"],
+  "archived_panel": "luna-procedural-ppo-20261119/medium/manifest.json",
+  "service_tier": "asap",
+  "max_output_tokens": {"low": 16384, "high": 16384},
+  "model_output_limits": {"glm": {"low": 131072}},
+  "cache_format": "board-prefix-v1"
+}

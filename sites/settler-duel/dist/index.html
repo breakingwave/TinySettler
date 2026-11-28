@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf8f1"><meta name="description" content="Play two-player Catan against TinySettler’s trained PPO policy.">
+<title>Catan Duel · TinySettler</title>
+<script src="./theme.js"></script>
+<link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./theme.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+  <a href="#table" class="brand" aria-label="TinySettler game table"><img src="./favicon.svg" alt=""><span>TinySettler</span></a>
+  <nav aria-label="Main navigation"><a href="#table" class="nav-current"><i data-icon="map"></i>Game table</a><button data-dialog="guide"><i data-icon="book"></i>Field guide</button></nav>
+  <div class="header-tools">
+    <span class="online" id="online"><span></span>Loading policy</span>
+    <button id="theme-toggle" type="button" role="switch" aria-label="Dark mode" aria-checked="false">
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.7 14a8.8 8.8 0 0 1-10.8-10.7A9 9 0 1 0 20.7 14Z"/></svg>
+      <span class="theme-label">Dark mode</span><span class="switch-track" aria-hidden="true"></span>
+    </button>
+  </div>
+</div></header>
+<main id="table">
+  <section class="intro"><div><h1>Catan <em>Duel</em></h1><p>A head-to-head match against TinySettler’s trained PPO policy.</p></div><button class="outline new-game" data-dialog="new"><i data-icon="reset"></i>New game</button></section>
+  <div id="loading" role="status">Preparing the island…</div>
+  <div id="game" hidden>
+    <div class="layout">
+      <div class="left">
+        <section class="board-card" aria-labelledby="board-title">
+          <div class="board-head"><div class="board-title"><i data-icon="map"></i><h2 id="board-title">Island board</h2></div><div class="board-meta"><span id="board-id"></span><span class="meta-divider"></span><span id="phase"></span></div></div>
+          <div id="board"></div>
+          <div class="board-key"><span class="key-title">Terrain</span><div id="legend"></div></div>
+        </section>
+        <section class="hand-card panel"><div class="section-head"><h2>Your hand</h2><span class="subtle" id="hand-count"></span></div><div id="hand"></div><div id="dev-hand"></div></section>
+      </div>
+      <aside>
+        <section class="score-card panel"><div class="section-head"><h2>Scoreboard</h2><span class="goal"><i data-icon="flag"></i>10 VP to win</span></div><div id="score"></div></section>
+        <section class="move-card panel" aria-live="polite"><div class="turn-status" id="turn-status"></div><h2 id="move-title"></h2><p id="move-note"></p><div id="controls"></div></section>
+        <section class="log-card panel"><div class="section-head"><h2>Game log</h2><button class="text-link" id="history-button" data-dialog="log">View all <i data-icon="arrow"></i></button></div><div id="log"></div></section>
+      </aside>
+    </div>
+  </div>
+  <footer><span>TinySettler</span><span>Two-player Catan <b>·</b> Open resources</span></footer>
+</main>
+<dialog id="dialog"><div class="dialog-inner"><button id="close" class="close" aria-label="Close"><i data-icon="close"></i></button><div id="dialog-content"></div></div></dialog>
+<script type="module" src="./app.js"></script>
+</body></html>

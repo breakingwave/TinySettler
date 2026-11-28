@@ -1,0 +1,59 @@
+{
+  "stock": {
+    "games": 40,
+    "wins": 3,
+    "wins_seat_1": 1,
+    "wins_seat_2": 2,
+    "wins_validation": 2,
+    "wins_test": 1,
+    "decision_seconds": {
+      "median": 14.810600996017456,
+      "p95": 15.865249156951904
+    },
+    "output_tokens_per_decision": {
+      "median": 1652.0,
+      "p95": 1716
+    },
+    "output_tokens": 1959543,
+    "input_tokens": 13932039,
+    "decisions": 1236,
+    "tool_decisions": 1236,
+    "tool_calls": 4003,
+    "tool_errors": 691,
+    "invalid_replies": 47,
+    "structured_final_decisions": 804
+  },
+  "tuned": {
+    "games": 40,
+    "wins": 19,
+    "wins_seat_1": 10,
+    "wins_seat_2": 9,
+    "wins_validation": 9,
+    "wins_test": 10,
+    "decision_seconds": {
+      "median": 4.6690144538879395,
+      "p95": 12.19411325454712
+    },
+    "output_tokens_per_decision": {
+      "median": 311,
+      "p95": 978
+    },
+    "output_tokens": 751700,
+    "input_tokens": 11810115,
+    "decisions": 1833,
+    "tool_decisions": 1828,
+    "tool_calls": 4377,
+    "tool_errors": 6,
+    "invalid_replies": 0,
+    "structured_final_decisions": 15
+  },
+  "paired": {
+    "tuned_only": 16,
+    "both_lost": 21,
+    "both_won": 3
+  },
+  "modal_cost_usd": {
+    "stock": "1.70031978",
+    "tuned": "1.13170749"
+  }
+}

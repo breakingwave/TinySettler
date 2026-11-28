@@ -1,4 +1,12 @@
 export const THINKING_PREFIX='Compare legal actions: ';
+export const EXTENDED_REASONING_TOKENS = 384;
+
+export function thinkingDeadlines(reasoningTokens) {
+  return reasoningTokens >= EXTENDED_REASONING_TOKENS
+    ? {reasoningDecodeMs:22000, reasoningWallMs:27000}
+    : {reasoningDecodeMs:12000, reasoningWallMs:18000};
+}
+
 export function boundedDraft(rawText){const closeIndex=rawText.indexOf('</think>');return THINKING_PREFIX+(closeIndex>=0?rawText.slice(0,closeIndex):rawText);}
 /** Isolated current-decision reasoning; no draft carries into the next game action. */
 export function boundedReasoningMessages(messages,budgetTokens=256){

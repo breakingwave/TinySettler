@@ -1,0 +1,290 @@
+{
+  "baseline": {
+    "games": 40,
+    "wins": 22,
+    "first_seat_wins": 10,
+    "second_seat_wins": 12,
+    "test_wins": 11,
+    "validation_wins": 11,
+    "decisions": 1885,
+    "decision_seconds": {
+      "median": 10.253098964691162,
+      "p95": 48.109649658203125
+    },
+    "output_tokens": 1512792,
+    "output_tokens_per_decision": {
+      "median": 308,
+      "p95": 1425
+    },
+    "forced_reasoning_closures": 0,
+    "input_tokens": 12205650,
+    "tool_calls": 4383,
+    "output_limit_replies": 41,
+    "output_tokens_in_limit_replies": 671744
+  },
+  "fast512": {
+    "games": 40,
+    "wins": 19,
+    "first_seat_wins": 10,
+    "second_seat_wins": 9,
+    "test_wins": 10,
+    "validation_wins": 9,
+    "decisions": 1833,
+    "decision_seconds": {
+      "median": 4.6690144538879395,
+      "p95": 12.19411325454712
+    },
+    "output_tokens": 751700,
+    "output_tokens_per_decision": {
+      "median": 311,
+      "p95": 978
+    },
+    "forced_reasoning_closures": 343,
+    "input_tokens": 11810115,
+    "tool_calls": 4377,
+    "output_limit_replies": 0,
+    "output_tokens_in_limit_replies": 0
+  },
+  "pairs": {
+    "both_won": 17,
+    "both_lost": 16,
+    "fast512_only": 2,
+    "baseline_only": 5
+  },
+  "method": {
+    "split": "10 validation and 10 test layouts, both seats, 40 matched games per configuration",
+    "opponent": "Frozen standalone PPO, greedy actor, checkpoint 1900",
+    "serving": "One Modal A100-80GB per configuration, up to ten independent concurrent game workers per arm. Accelerated arm uses CUDA graph decoding and final-only streaming. Baseline uses eager decoding and cumulative streaming.",
+    "reasoning": "512-token first pass per free model reply in accelerated arm, with a forced reasoning close when needed. Tool arguments and move can continue within the original total output limit. Baseline has a 16384-token total limit per free reply. Same structured final round in both.",
+    "decision_seconds": "First local model request to final reply for each Qwen move, including multiple rounds, local evaluator calls between rounds, queue and worker startup when applicable. PPO and forced moves excluded. Percentile uses nearest rank.",
+    "tokens": "Generated model tokens for all rounds, including tools and retries. Inserted closing marker and prompt tokens excluded from generated counts.",
+    "cost": "All Modal resource charges per isolated app, including GPU, CPU, memory and network egress. Local emulator and evaluator run on the host."
+  },
+  "archived_baseline_crosscheck": [
+    {
+      "panel_seed": "2026112203",
+      "board": "6",
+      "seat": 2,
+      "same_winner": true,
+      "same_moves": false
+    },
+    {
+      "panel_seed": "2026112203",
+      "board": "10",
+      "seat": 2,
+      "same_winner": false,
+      "same_moves": false
+    },
+    {
+      "panel_seed": "2026112203",
+      "board": "17",
+      "seat": 1,
+      "same_winner": false,
+      "same_moves": false
+    },
+    {
+      "panel_seed": "2026112203",
+      "board": "19",
+      "seat": 1,
+      "same_winner": true,
+      "same_moves": false
+    },
+    {
+      "panel_seed": "2026112203",
+      "board": "22",
+      "seat": 2,
+      "same_winner": true,
+      "same_moves": false
+    },
+    {
+      "panel_seed": "2026112203",
+      "board": "24",
+      "seat": 2,
+      "same_winner": false,
+      "same_moves": false
+    },
+    {
+      "panel_seed": "2026112203",
+      "board": "27",
+      "seat": 1,
+      "same_winner": true,
+      "same_moves": false
+    },
+    {
+      "panel_seed": "2026112204",
+      "board": "5",
+      "seat": 1,
+      "same_winner": false,
+      "same_moves": false
+    },
+    {
+      "panel_seed": "2026112204",
+      "board": "10",
+      "seat": 2,
+      "same_winner": true,
+      "same_moves": false
+    },
+    {
+      "panel_seed": "2026112204",
+      "board": "21",
+      "seat": 1,
+      "same_winner": true,
+      "same_moves": false
+    }
+  ],
+  "billing": {
+    "baseline": {
+      "app_id": "ap-GjJIHy96kfKs9oKjWoxAG9",
+      "by_resource_usd": {
+        "A100-80GB": "5.77777753",
+        "Memory": "0.59164443",
+        "Network Egress": "0.00026166",
+        "CPU": "0.43728498"
+      },
+      "total_usd": "6.80696860",
+      "rows": [
+        {
+          "object_id": "ap-GjJIHy96kfKs9oKjWoxAG9",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T21:00:00",
+          "resource": "A100-80GB",
+          "cost": "1.43194400"
+        },
+        {
+          "object_id": "ap-GjJIHy96kfKs9oKjWoxAG9",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T21:00:00",
+          "resource": "Memory",
+          "cost": "0.14663107"
+        },
+        {
+          "object_id": "ap-GjJIHy96kfKs9oKjWoxAG9",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T21:00:00",
+          "resource": "Network Egress",
+          "cost": "0.00026103"
+        },
+        {
+          "object_id": "ap-GjJIHy96kfKs9oKjWoxAG9",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T21:00:00",
+          "resource": "CPU",
+          "cost": "0.10839230"
+        },
+        {
+          "object_id": "ap-GjJIHy96kfKs9oKjWoxAG9",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T22:00:00",
+          "resource": "A100-80GB",
+          "cost": "2.50000027"
+        },
+        {
+          "object_id": "ap-GjJIHy96kfKs9oKjWoxAG9",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T22:00:00",
+          "resource": "Memory",
+          "cost": "0.25600003"
+        },
+        {
+          "object_id": "ap-GjJIHy96kfKs9oKjWoxAG9",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T22:00:00",
+          "resource": "Network Egress",
+          "cost": "3.7E-7"
+        },
+        {
+          "object_id": "ap-GjJIHy96kfKs9oKjWoxAG9",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T22:00:00",
+          "resource": "CPU",
+          "cost": "0.18920002"
+        },
+        {
+          "object_id": "ap-GjJIHy96kfKs9oKjWoxAG9",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T23:00:00",
+          "resource": "A100-80GB",
+          "cost": "1.84583326"
+        },
+        {
+          "object_id": "ap-GjJIHy96kfKs9oKjWoxAG9",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T23:00:00",
+          "resource": "Memory",
+          "cost": "0.18901333"
+        },
+        {
+          "object_id": "ap-GjJIHy96kfKs9oKjWoxAG9",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T23:00:00",
+          "resource": "Network Egress",
+          "cost": "2.6E-7"
+        },
+        {
+          "object_id": "ap-GjJIHy96kfKs9oKjWoxAG9",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T23:00:00",
+          "resource": "CPU",
+          "cost": "0.13969266"
+        }
+      ]
+    },
+    "fast512": {
+      "app_id": "ap-8wzDa8BhzFpDf7Hg8K29Jk",
+      "by_resource_usd": {
+        "A100-80GB": "0.95694485",
+        "Memory": "0.09799115",
+        "Network Egress": "0.00426478",
+        "CPU": "0.07250671"
+      },
+      "total_usd": "1.13170749",
+      "rows": [
+        {
+          "object_id": "ap-8wzDa8BhzFpDf7Hg8K29Jk",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T21:00:00",
+          "resource": "A100-80GB",
+          "cost": "0.95694485"
+        },
+        {
+          "object_id": "ap-8wzDa8BhzFpDf7Hg8K29Jk",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T21:00:00",
+          "resource": "Memory",
+          "cost": "0.09799115"
+        },
+        {
+          "object_id": "ap-8wzDa8BhzFpDf7Hg8K29Jk",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T21:00:00",
+          "resource": "Network Egress",
+          "cost": "0.00426478"
+        },
+        {
+          "object_id": "ap-8wzDa8BhzFpDf7Hg8K29Jk",
+          "description": "tinysettler-qwen3-heldout",
+          "environment": "main",
+          "interval_start": "2026-11-22T21:00:00",
+          "resource": "CPU",
+          "cost": "0.07250671"
+        }
+      ]
+    },
+    "checked_at": "2026-11-22T23:47:18.639252+00:00"
+  }
+}

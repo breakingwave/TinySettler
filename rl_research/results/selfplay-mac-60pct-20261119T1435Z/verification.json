@@ -1,0 +1,60 @@
+{
+  "archives": {
+    "15": {
+      "iteration": 561,
+      "path": "selfplay-15min.pt",
+      "sha256": "969a757da15245bcf7c7185d2a1cd55eb369e3cdcd1390137f86cd16b290b73b",
+      "transitions": 7348330
+    },
+    "30": {
+      "iteration": 1133,
+      "path": "selfplay-30min.pt",
+      "sha256": "179a740e8a2250e0ea43452ada4e868de319d5d47585712cff70d680798d9ff9",
+      "transitions": 14798610
+    },
+    "45": {
+      "iteration": 1716,
+      "path": "selfplay-45min.pt",
+      "sha256": "ecfe644ba48ce7a188dc45d58776ead4529693aabccd5fc0d42fd2431b42e212",
+      "transitions": 22400774
+    }
+  },
+  "attempts": {
+    "duel": 10000,
+    "endpoint_d2": 10000,
+    "endpoint_d3": 10000,
+    "parent_d2": 10000,
+    "parent_d3": 10000
+  },
+  "endpoint_sha256": "56196b260605baf7df5ea401c74caffbdf257d210b6b1406d87522171b43e6e2",
+  "game_archives": 250,
+  "games": 243200,
+  "gradients_and_rollout_max_behavior_error": 3.6716461181640625e-05,
+  "layout_counts": {
+    "historical": 1000,
+    "legacy-pilot": 128,
+    "sp-eval": 5000,
+    "sp-pilot": 176,
+    "sp-train": 243328
+  },
+  "new_parameter_values": 759605,
+  "parent_sha256": "6c1c7db7f1bbe7dbbcb13ec4a6679d30a6a3d0bf0dcf0b4d9015eca6893ad679",
+  "prior_overlap": 0,
+  "resource_samples": 185,
+  "source_hashes": {
+    "evaluate_selfplay.py": "31d482911f8e1002da97c7130afcd4ef03c72e01a03da0afdf5740c532446cf3",
+    "measure_selfplay.py": "55ac468f47b9f8ff1a2ccdbc63167ba24fb059ac083ceb70f59093a6f07eac70",
+    "selfplay_games.py": "1202c7fcd52d86ac5ce0a31a3e62332dd94d298cdefa4ed5ab072549d658af4d",
+    "selfplay_hour.py": "8c26499fc8b460bc6edcf7ec9f6f769da4128130a3466c5768ea6d0f023af43f",
+    "selfplay_ppo.py": "ce9c2fb6e4d1b0ba790f09355c2c05f2854e730f4510fb366fb7225d1ff7941e",
+    "selfplay_transport.py": "be6311e81f546c9523975330182095e63779dbfe6ee738cd556095c105f96ed6"
+  },
+  "train_heldout_overlap": 0,
+  "training_cpu_percent": 54.768668297138134,
+  "training_cpu_sample_mean": 55.057811974915296,
+  "training_cpu_sample_p95": 59.06819869159462,
+  "training_process_rss_peak_bytes": 3446718464,
+  "training_seconds": 2983.36233449867,
+  "transitions": 24774380,
+  "updates_checked": 1900
+}

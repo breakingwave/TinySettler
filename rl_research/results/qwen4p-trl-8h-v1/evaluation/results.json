@@ -1,0 +1,122 @@
+{
+  "arms": {
+    "adapted": {
+      "deals": 167,
+      "decisions": 1202,
+      "games": 14,
+      "invalid_replies": 24,
+      "mean_points": 6.142857142857143,
+      "points": 86,
+      "trade_decisions": 815,
+      "trade_decisions_with_invalid_reply": 20,
+      "trade_previews": 493,
+      "truncated": 0,
+      "win_rate": 0.07142857142857142,
+      "wins": 1
+    },
+    "flat": {
+      "deals": 161,
+      "decisions": 1122,
+      "games": 14,
+      "invalid_replies": 12,
+      "latency_p50_p95": [
+        3.366,
+        8.964550000000006
+      ],
+      "mean_points": 5.857142857142857,
+      "reasoning_p50_p95": [
+        183.0,
+        519.0
+      ],
+      "tool_calls": 1327,
+      "truncated": 0,
+      "win_rate": 0.07142857142857142,
+      "wins": 1
+    },
+    "kimi": {
+      "deals": 123,
+      "decisions": 1187,
+      "games": 14,
+      "invalid_replies": 7,
+      "mean_points": 6.214285714285714,
+      "points": 87,
+      "trade_decisions": 781,
+      "trade_decisions_with_invalid_reply": 6,
+      "trade_previews": 605,
+      "truncated": 0,
+      "win_rate": 0.14285714285714285,
+      "wins": 2
+    },
+    "parent": {
+      "deals": 160,
+      "decisions": 977,
+      "games": 14,
+      "invalid_replies": 238,
+      "mean_points": 4.357142857142857,
+      "points": 61,
+      "trade_decisions": 700,
+      "trade_decisions_with_invalid_reply": 181,
+      "trade_previews": 1881,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "wins": 0
+    },
+    "ppo": {
+      "deals": 83,
+      "games": 14,
+      "mean_points": 6.642857142857143,
+      "points": 93,
+      "truncated": 0,
+      "win_rate": 0.14285714285714285,
+      "wins": 2
+    },
+    "tree": {
+      "deals": 144,
+      "decisions": 1112,
+      "games": 14,
+      "invalid_replies": 20,
+      "latency_p50_p95": [
+        3.8600000000000003,
+        9.31645
+      ],
+      "mean_points": 4.928571428571429,
+      "reasoning_p50_p95": [
+        189.0,
+        512.7000000000003
+      ],
+      "tool_calls": 1312,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "wins": 0
+    }
+  },
+  "paired": {
+    "flat-adapted": {
+      "gain": 0.0,
+      "gained": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "lost": 0
+    },
+    "tree-adapted": {
+      "gain": -0.07142857142857142,
+      "gained": 0,
+      "interval": [
+        -0.21428571428571427,
+        0.0
+      ],
+      "lost": 1
+    },
+    "tree-flat": {
+      "gain": -0.07142857142857142,
+      "gained": 0,
+      "interval": [
+        -0.21428571428571427,
+        0.0
+      ],
+      "lost": 1
+    }
+  }
+}
